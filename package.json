@@ -1,5 +1,5 @@
 {
-  "name": "portfolio",
+  "name": "abd-elaziz-magdy-portfolio",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
@@ -38,5 +38,7 @@
   },
   "devDependencies": {
     "tailwindcss": "^3.4.1"
-  }
+  },
+  "description": "Portfolio of Abd Elaziz Magdy (Zezo), frontend developer in Jeddah, Saudi Arabia \u2014 React, Next.js, TypeScript, Tailwind CSS.",
+  "author": "Abd Elaziz Magdy <zshosha424@gmail.com>"
 }
