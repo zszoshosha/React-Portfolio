@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# Abd Elaziz Magdy (Zezo) — Frontend Developer Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio of **Abd Elaziz Magdy (Zezo)**, a frontend developer based in
+Jeddah, Saudi Arabia. I build responsive web interfaces with **React, Next.js,
+TypeScript and Tailwind CSS**, including Arabic RTL layouts. Since February 2024
+I have been learning and building independent projects — this site presents
+that work honestly, with live demos and open source code.
 
-## Available Scripts
+> Note: this portfolio itself is not deployed yet; the projects below are live.
 
-In the project directory, you can run:
+## Featured projects
 
-### `npm start`
+| Project | What it is | Stack | Live | Code |
+| --- | --- | --- | --- | --- |
+| Pizza Palace — Food Ordering | Menu, search, cart, Stripe checkout and order tracking; Arabic-first with full RTL support | Next.js 15, React 19, TypeScript, Tailwind CSS, Prisma, Stripe | [Live demo](https://food-ordering-app-one-phi.vercel.app/) | [GitHub](https://github.com/zszoshosha/food-ordering-app) |
+| Wild Oasis — Cabin Booking | Cabin browsing, availability, date picking and reservations with sign-in | Next.js, JavaScript, Tailwind CSS, Supabase, NextAuth | [Live demo](https://wild-oasis-hotel.vercel.app/) | [GitHub](https://github.com/zszoshosha/wild-oasis-hotel) |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Skills
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+React · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML5 · CSS3 ·
+Git & GitHub. Inside my Next.js projects I have also used Prisma, Supabase,
+NextAuth and Stripe for data, authentication and payments.
 
-### `npm test`
+## Contact
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Email: [zshosha424@gmail.com](mailto:zshosha424@gmail.com)
+- LinkedIn: [linkedin.com/in/abd-elaziz-magdy-922181239](https://www.linkedin.com/in/abd-elaziz-magdy-922181239)
+- GitHub: [github.com/zszoshosha](https://github.com/zszoshosha)
 
-### `npm run build`
+Open to frontend roles (remote, Jeddah or Riyadh) and freelance website work.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Running this site locally
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Built with Create React App (React 18) and Tailwind CSS 3.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+npm install
+npm start        # dev server at http://localhost:3000
+npm test         # test runner
+npm run build    # production build in build/
+```
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+<div dir="rtl" lang="ar">
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# عبد العزيز مجدي (زيزو) — ملف أعمال مطوّر واجهات أمامية
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+الموقع الشخصي لـ **عبد العزيز مجدي (زيزو)**، مطوّر واجهات أمامية (Frontend
+Developer) مقيم في جدة، السعودية. أبني واجهات ويب متجاوبة باستخدام **React
+وNext.js وTypeScript وTailwind CSS**، بما في ذلك واجهات عربية بدعم كامل
+للاتجاه من اليمين لليسار (RTL). منذ فبراير 2024 وأنا أتعلّم وأبني مشاريع
+مستقلة، وهذا الموقع يعرض هذا العمل بصدق، مع روابط حية وكود مفتوح المصدر.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+> ملاحظة: هذا الموقع نفسه غير منشور بعد، لكن المشاريع التالية منشورة وتعمل.
 
-## Learn More
+## المشاريع
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Pizza Palace — طلب الطعام:** قائمة طعام وبحث وسلة شراء ودفع عبر Stripe
+  وتتبّع للطلب، بالعربية أولاً مع دعم RTL كامل. التقنيات: Next.js 15 وReact 19
+  وTypeScript وTailwind CSS وPrisma وStripe.
+  [الموقع الحي](https://food-ordering-app-one-phi.vercel.app/) ·
+  [الكود على GitHub](https://github.com/zszoshosha/food-ordering-app)
+- **Wild Oasis — حجز الأكواخ:** تصفّح الأكواخ والتحقق من التوفر واختيار
+  التواريخ وإدارة الحجوزات بعد تسجيل الدخول. التقنيات: Next.js وJavaScript
+  وTailwind CSS وSupabase وNextAuth.
+  [الموقع الحي](https://wild-oasis-hotel.vercel.app/) ·
+  [الكود على GitHub](https://github.com/zszoshosha/wild-oasis-hotel)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## المهارات
 
-### Code Splitting
+React وNext.js وTypeScript وJavaScript وTailwind CSS وHTML5 وCSS3 وGit
+وGitHub. وداخل مشاريعي بـ Next.js استخدمت أيضاً Prisma وSupabase وNextAuth
+وStripe للبيانات وتسجيل الدخول والمدفوعات.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## التواصل
 
-### Analyzing the Bundle Size
+- البريد: [zshosha424@gmail.com](mailto:zshosha424@gmail.com)
+- لينكدإن: [linkedin.com/in/abd-elaziz-magdy-922181239](https://www.linkedin.com/in/abd-elaziz-magdy-922181239)
+- جيت هب: [github.com/zszoshosha](https://github.com/zszoshosha)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+متاح لوظائف تطوير الواجهات الأمامية (عن بُعد، أو في جدة أو الرياض) ولأعمال
+المواقع الحرة (فريلانس).
 
-### Making a Progressive Web App
+## تشغيل الموقع محلياً
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+مبني بـ Create React App (React 18) وTailwind CSS 3:
 
-### Advanced Configuration
+```bash
+npm install
+npm start        # خادم التطوير على http://localhost:3000
+npm test         # تشغيل الاختبارات
+npm run build    # بناء نسخة الإنتاج في مجلد build/
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+</div>
